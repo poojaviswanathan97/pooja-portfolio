@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pooja Viswanathan, Computational Biology and Clinical Systems</title>
-<meta name="description" content="Pooja Viswanathan. Computer science undergraduate at PES University, Bangalore. Document forensics, biomedical signals, clinical software, computational biology.">
+<meta name="description" content="Pooja Viswanathan. Computer science undergraduate at PES University, Bangalore, with a Minor in MedTech. Biomedical data science, computational biology, biomedical signal processing and clinical software.">
 <meta name="theme-color" content="#0b0e14">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -121,7 +121,7 @@ a{color:var(--amber);text-decoration:none}
 .chip{
   display:inline-flex;align-items:center;justify-content:center;gap:7px;height:32px;padding:0 10px;
   border:1px solid var(--line);border-radius:2px;background:var(--surface-2);color:var(--muted);
-  font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;white-space:nowrap;
   transition:color .2s,border-color .2s,transform .2s;
 }
 .chip:hover{color:var(--amber);border-color:var(--amber);transform:translateY(-1px)}
@@ -380,7 +380,7 @@ details[open] summary .pm{transform:rotate(45deg)}
 
 /* ---------- responsive ---------- */
 @media (max-width:1000px){ .grid-3{grid-template-columns:1fr} }
-@media (max-width:820px){
+@media (max-width:920px){
   body{font-size:16.5px}
   .top nav{
     display:none;position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;gap:0;
@@ -389,6 +389,7 @@ details[open] summary .pm{transform:rotate(45deg)}
   .top nav.show{display:flex}
   .top-in{position:relative}
   #burger{display:inline-flex}
+  #open-pal{margin-left:auto}
   .grid-2{grid-template-columns:1fr}
   .about-head{grid-template-columns:1fr;gap:22px;justify-items:start}
   .portrait{max-width:200px}
@@ -431,6 +432,7 @@ details[open] summary .pm{transform:rotate(45deg)}
       <a href="#/home">Home</a>
       <a href="#/about">About</a>
       <a href="#/work">Work</a>
+      <a href="#/papers">Papers</a>
       <a href="#/path">Path</a>
       <a href="#/toolkit">Toolkit</a>
       <a href="#/honours">Honours</a>
@@ -452,7 +454,7 @@ details[open] summary .pm{transform:rotate(45deg)}
 <section class="route" data-route="home" id="r-home">
   <div class="hero">
     <h1 class="rv">Pooja<br>Viswanathan</h1>
-    <p class="hero-sub rv">I build systems that read evidence off the body and off the page. Biomedical signals, forensic document analysis, and clinical software that has to be trusted the first time.</p>
+    <p class="hero-sub rv">Computer science undergraduate focused on biomedical data science and computational biology. I build models that read evidence off the body, and clinical software that has to be trusted the first time.</p>
     <div class="hero-meta rv">
       <a href="mailto:pooja.viswanathan97@gmail.com">pooja.viswanathan97@gmail.com</a>
       <span>Bangalore, India</span>
@@ -461,7 +463,6 @@ details[open] summary .pm{transform:rotate(45deg)}
     </div>
     <div class="btns rv">
       <a class="btn solid" href="#/work">See the work <svg viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
-      <!-- TODO: drop Pooja_Viswanathan_Resume.pdf next to this file for this link to work -->
       <a class="btn" href="Pooja_Viswanathan_Resume.pdf" target="_blank" rel="noopener">Resume</a>
       <a class="btn" href="#/contact">Contact</a>
     </div>
@@ -474,9 +475,9 @@ details[open] summary .pm{transform:rotate(45deg)}
 
   <div style="height:26px"></div>
   <div class="stats rv">
-    <div class="stat"><b class="count" data-to="92.2" data-dp="1" data-suf="%">0</b><s>Subject independent accuracy, sEMG model</s></div>
-    <div class="stat"><b class="count" data-to="106" data-dp="0">0</b><s>Automated tests on the triage build</s></div>
-    <div class="stat"><b class="count" data-to="4" data-dp="0">0</b><s>Systems taken end to end</s></div>
+    <div class="stat"><b class="count" data-to="92.2" data-dp="1" data-suf="%">0</b><s>sEMG model accuracy, 40 subjects, subject grouped validation</s></div>
+    <div class="stat"><b class="count" data-to="3" data-dp="0">0</b><s>Research papers, one as first author</s></div>
+    <div class="stat"><b class="count" data-to="0.965" data-dp="3">0</b><s>AUC on unseen writers, ForenSight AI</s></div>
     <div class="stat"><b class="count" data-to="8.11" data-dp="2">0</b><s>CGPA, PES University</s></div>
   </div>
 
@@ -501,17 +502,19 @@ details[open] summary .pm{transform:rotate(45deg)}
   <div class="grid-2 rv" style="margin-top:34px">
     <div class="card">
       <p>Most of what I build sits on that seam. Signal processing and deep learning on one side, and the unglamorous discipline of audit logs, access control and compliance on the other. A model that is right most of the time is a paper. A system a clinician can lean on at 3 a.m. is something else.</p>
-      <p style="margin-bottom:0">The MedTech minor is where the two meet. It put me through radiology and imaging, healthcare informatics, clinical decision algorithms and biostatistics, and it sent me into the Emergency and Casualty department at PES Hospital. Watching triage happen under real load changed how I write software for clinicians. A form field is a decision someone has to make while a room is filling up.</p>
+      <p style="margin-bottom:0">The MedTech minor, run in collaboration with PES Hospital, is where the two meet. It put me through medical image processing, radiology and imaging, healthcare informatics and analytics, and human physiology taught by MBBS faculty, and it sent me into the Emergency and Casualty department at PES Hospital for four weeks. Watching triage happen under real load changed how I write software for clinicians. A form field is a decision someone has to make while a room is filling up.</p>
     </div>
     <div class="card">
       <span class="idx">Education</span>
       <h3>B.Tech, Computer Science and Engineering</h3>
       <p class="small" style="margin-bottom:18px">PES University, Bangalore</p>
       <ul class="tags" style="margin-bottom:20px">
-        <li>2023 to 2027</li><li>CGPA 8.11</li><li>Minor in MedTech</li>
+        <li>2023 to 2027</li><li>CGPA 8.11 / 10</li><li>Minor in MedTech</li>
       </ul>
+      <p class="small" style="margin-bottom:8px">Core CS</p>
+      <p>Machine Learning, Linear Algebra, Design and Analysis of Algorithms, Database Management Systems, Operating Systems.</p>
       <p class="small" style="margin-bottom:8px">Minor coursework</p>
-      <p style="margin-bottom:0">Algorithms in Medicine, Healthcare Informatics, Radiology and Imaging, Healthcare Analytics.</p>
+      <p style="margin-bottom:0">Algorithms in Medicine, Advanced Medical Image Processing, Healthcare Informatics, Healthcare Analytics, Radiology and Imaging, Human Systems and Subsystems.</p>
     </div>
   </div>
 
@@ -519,7 +522,7 @@ details[open] summary .pm{transform:rotate(45deg)}
 
   <div class="card rv" style="margin-top:16px">
     <span class="idx">Where I am going</span>
-    <p style="margin-bottom:0">Computational biology. Biological network analysis, genomics and proteomics, and machine learning on problems where the ground truth is a living system rather than a benchmark. In the meantime I write a lot of Python, teach a lot of algorithms, and read well outside my degree.</p>
+    <p style="margin-bottom:0">Graduate study in computational biology and bioinformatics. Biomedical data science, biomedical signal processing, medical imaging, and machine learning on problems where the ground truth is a living system rather than a benchmark. In the meantime I write a lot of Python, teach a lot of algorithms, and read well outside my degree.</p>
   </div>
 </section>
 
@@ -531,16 +534,24 @@ details[open] summary .pm{transform:rotate(45deg)}
   <div class="stack" id="work-list"></div>
 </section>
 
+<!-- ============ PAPERS ============ -->
+<section class="route" data-route="papers" id="r-papers">
+  <div class="fig rv"><b>Page 04</b><span>Papers</span><hr></div>
+  <h2 class="display rv">Research papers</h2>
+  <p class="rv" style="margin-bottom:32px">One published, two under review.</p>
+  <div class="stack rv" id="paper-list"></div>
+</section>
+
 <!-- ============ PATH ============ -->
 <section class="route" data-route="path" id="r-path">
-  <div class="fig rv"><b>Page 04</b><span>Path</span><hr></div>
+  <div class="fig rv"><b>Page 05</b><span>Path</span><hr></div>
   <h2 class="display rv">The route so far</h2>
   <div class="card rv" style="margin-top:28px"><div class="tl" id="timeline"></div></div>
 </section>
 
 <!-- ============ TOOLKIT ============ -->
 <section class="route" data-route="toolkit" id="r-toolkit">
-  <div class="fig rv"><b>Page 05</b><span>Toolkit</span><hr></div>
+  <div class="fig rv"><b>Page 06</b><span>Toolkit</span><hr></div>
   <h2 class="display rv">The bench, laid out</h2>
   <p class="rv">Hover or tap any instrument. The cross reference shows where I have actually used it.</p>
   <div class="trace rv" id="trace"><b>Cross reference</b> <span id="trace-out">Awaiting selection</span></div>
@@ -549,23 +560,35 @@ details[open] summary .pm{transform:rotate(45deg)}
 
 <!-- ============ HONOURS ============ -->
 <section class="route" data-route="honours" id="r-honours">
-  <div class="fig rv"><b>Page 06</b><span>Honours</span><hr></div>
+  <div class="fig rv"><b>Page 07</b><span>Honours</span><hr></div>
   <h2 class="display rv">Recognition</h2>
   <div class="stack rv" style="margin-top:28px" id="awards"></div>
   <div class="card rv" style="margin-top:16px">
     <span class="idx">Teaching and clinics</span>
     <h3>Teaching assistant, Data Structures and Algorithms</h3>
-    <p class="small" style="margin-bottom:12px">PES University, under Prof. N. S. Kumar</p>
-    <p>Lab sessions, doubt clearing and evaluation for the core DSA course. Explaining a balanced tree to thirty people who are each stuck somewhere different is a fast way to find the gaps in your own understanding.</p>
-    <h3 style="margin-top:24px">Hospital internship, Emergency and Casualty</h3>
-    <p class="small" style="margin-bottom:12px">PES Hospital</p>
-    <p style="margin-bottom:0">Observed live clinical workflows in an active emergency department, including patient triage, diagnostic equipment in use, and the operational pressure physicians work under. It is the reason my clinical software starts from the constraints of the room rather than the shape of the database.</p>
+    <p class="small" style="margin-bottom:12px">PES University, under Prof. N. S. Kumar &nbsp;&#183;&nbsp; Aug to Dec 2026</p>
+    <p>Supporting faculty across two sections, about a hundred second year B.Tech students, for the full semester, and reviewing individual submissions. I also review DSA question papers, lecture decks and C source files, catching compilation errors and incorrect quiz answer keys before they reach students.</p>
+    <h3 style="margin-top:24px">Teaching assistant, MedInnTech minor (cohorts 2 and 3)</h3>
+    <p class="small" style="margin-bottom:12px">PES University, under Prof. S. Lakshmeesha, Head of MedInnTech &nbsp;&#183;&nbsp; 2026 to 2027</p>
+    <p>As a member of the first cohort of the Medical Innovation and Technology minor, I give feedback on the curriculum and guide incoming juniors ahead of the January 2027 launch.</p>
+    <h3 style="margin-top:24px">Hospital intern, Emergency and Casualty</h3>
+    <p class="small" style="margin-bottom:12px">PES Hospital, Bengaluru &nbsp;&#183;&nbsp; June 2026, 4 weeks full time</p>
+    <p style="margin-bottom:0">Observed live clinical workflows, patient triage and diagnostic equipment in an active emergency department. It is the reason my clinical software starts from the constraints of the room rather than the shape of the database, and it shaped the triage console on the Work page.</p>
+  </div>
+  <div class="card rv" style="margin-top:16px">
+    <span class="idx">Outside the lab</span>
+    <h3>Drama</h3>
+    <p>Eight years of training and performance at the Bangalore School of Speech and Drama. LAMDA Grade 4 with Distinction.</p>
+    <h3 style="margin-top:24px">Cricket</h3>
+    <p>Intra college cricket at PES University.</p>
+    <h3 style="margin-top:24px">Volunteer teaching</h3>
+    <p style="margin-bottom:0">Taught English online to a Grade 6 student during the COVID-19 lockdown (2021 to 2022), and taught juniors at school to solve the Rubik's cube.</p>
   </div>
 </section>
 
 <!-- ============ CONTACT ============ -->
 <section class="route" data-route="contact" id="r-contact">
-  <div class="fig rv"><b>Page 07</b><span>Contact</span><hr></div>
+  <div class="fig rv"><b>Page 08</b><span>Contact</span><hr></div>
   <h2 class="display rv">If any of this overlaps with what you are building, write to me.</h2>
 
   <div class="grid-2 rv" style="margin-top:30px">
@@ -575,7 +598,7 @@ details[open] summary .pm{transform:rotate(45deg)}
         <a href="mailto:pooja.viswanathan97@gmail.com">pooja.viswanathan97@gmail.com</a>
       </p>
       <p class="small" style="margin-bottom:6px">Bangalore, Karnataka, IST</p>
-      <p class="small" style="margin-bottom:22px">Open to software engineering, machine learning and health tech roles</p>
+      <p class="small" style="margin-bottom:22px">Applying to graduate programmes in computational biology and bioinformatics. Open to research collaborations.</p>
       <div class="btns" style="margin-top:0">
         <button class="btn" id="copy-mail">Copy email</button>
         <a class="btn" href="https://www.linkedin.com/in/pooja-viswanathan-6540892a6/" target="_blank" rel="noopener">LinkedIn</a>
@@ -625,105 +648,140 @@ var el = function(tag, cls, html){ var n = document.createElement(tag); if(cls) 
 
 /* ========== DATA ========== */
 var PILLARS = [
-  { t:"Document forensics", d:"Signature verification, tamper detection and evidence fusion that reports how sure it is, and abstains when it is not sure at all." },
-  { t:"Biomedical signals", d:"Surface EMG and time series from the body. Feature design, deep architectures, and validation splits that do not lie to you." },
+  { t:"Biomedical signals", d:"Surface EMG and time series from the body. Feature design, lightweight deep architectures, and validation splits that do not lie to you." },
+  { t:"Computational biology", d:"Where I am headed. Biomedical data science and machine learning on problems where the ground truth is a living system." },
   { t:"Clinical systems", d:"Triage workflows, role based access, tamper evident audit trails and statutory reporting. Software that survives an audit." },
-  { t:"Computational biology", d:"Where I want to end up. Biological networks, genomics and proteomics, and machine learning on living systems." }
+  { t:"Document forensics", d:"Signature verification and evidence fusion that reports how sure it is, and sends a case for review when it is not sure at all." }
 ];
 
 var WORK = [
   {
-    n:"01", tag:"Capstone", title:"ForenSight AI",
-    meta:"2025 to present",
-    blurb:"A forensic platform that decides whether a signed document is what it claims to be, then shows an examiner why it reached that conclusion. It compares a questioned signature against reference samples, inspects the document for tampering, and fuses the evidence into a single verdict.",
-    role:"My part of the build is document quality assessment and the OCR pipeline, which decide how much any of the downstream evidence is actually worth.",
-    tags:["Python","Siamese networks","BiLSTM","OpenCV","SHAP","LIME"],
-    aim:"Signature checks and document tamper checks usually live in separate tools, and neither will tell you when it does not have enough to go on.",
-    method:"An offline branch compares signatures with a Siamese network trained with contrastive loss on CEDAR and BHSig260. An online branch reads dynamic pen data with a BiLSTM on SVC2004. Error level analysis handles tampering on CASIA v2.0, with document classification and text extraction alongside it.",
-    out:"Reliability weighted fusion, where every factor declares whether it has real evidence and how far it should be trusted. Modules can abstain, the system can return an indeterminate verdict rather than guess, and per factor contributions are surfaced with SHAP and LIME.",
-    link:null
-  },
-  {
-    n:"02", tag:"Clinical systems", title:"Emergency Department Triage and Medico Legal Workflow",
-    meta:"2026",
-    blurb:"A production style emergency department console covering five level AIIMS TP triage, treat first quick registration, and India's medico legal case workflow from arrival to disposition.",
-    role:null,
-    tags:["Flask","PostgreSQL","RBAC","SHA 256","106 tests"],
-    aim:"Emergency departments run on speed, but medico legal cases run on proof. The same screen has to serve both without slowing a clinician down.",
-    method:"Triage advisory logic recomputes on the server at submission, so the advisory only clinical guarantee cannot be bypassed by editing client code. Both the suggested and the clinician confirmed acuity are stored. A mandatory reporting engine covers POCSO, IDSP, burns and poisoning with statute citations and a chain of custody evidence log.",
-    out:"A tamper evident audit trail on a SHA 256 hash chain, role based access across clinical and clerical roles, all six disposition pathways enforcing their own required fields at the database level, and 106 automated tests across four suites.",
-    link:"https://ed-triage-snowy.vercel.app"
-  },
-  {
-    n:"03", tag:"Deep learning", title:"Sarcopenia detection from surface EMG",
+    n:"01", tag:"Research", title:"Muscle degeneration risk detection from surface EMG",
     meta:"2025 to 2026",
-    blurb:"A dual branch model that learns from the raw electromyography signal and from domain specific biomedical features at the same time, with a custom cross attention fusion layer that lets the branches inform each other instead of being stitched together at the end.",
+    blurb:"TCCT, a lightweight dual branch CNN and Transformer model that fuses the raw surface EMG signal with established biomarkers through a novel cross attention module, LCAF, so the two branches inform each other instead of being stitched together at the end.",
+    role:"Independent research, not a course requirement, guided by Dr. M. Farida Begam, Professor, Dept. of CSE, PES University. An interdisciplinary team with Electrical Engineering students and Dr. Komala Devi, Professor and Head of Physiology, PES Institute of Medical Sciences and Research. First author of the resulting paper.",
+    tags:["CNN","Transformer","Cross attention","359K parameters","Wearable"],
+    aim:"Screening for muscle degeneration should happen where people actually are, not in a gait lab, which means a model light enough to run on a wearable.",
+    method:"Two branches, one over the raw sEMG signal and one over established biomarkers, joined by LCAF, a learned cross attention fusion module that is bidirectional rather than a late concatenation. The whole model has 359K parameters, built for real time wearable use.",
+    out:"92.2% accuracy on 40 subjects under subject grouped validation, 13.4 points above a deep learning baseline (MS-TCN). Paper under review at NCC 2027, IISc Bengaluru.",
+    links:[{ href:"https://drive.google.com/file/d/14aVwEu9nkjODLwd9y9UO3kgC_5glYksm/view", label:"Read the paper" }]
+  },
+  {
+    n:"02", tag:"Capstone", title:"ForenSight AI",
+    meta:"2026",
+    blurb:"A hybrid neural platform for document and signature integrity. It fuses signature, page, metadata and file registry checks into a single 0 to 100 risk score with an Accept, Review or Reject decision, and shows an examiner why it reached that conclusion.",
+    role:"My own contribution centred on the offline signature verifier, which I took from an AUC of about 0.73 to 0.965 on writers the model had never seen.",
+    tags:["Python","Siamese networks","BiLSTM","OpenCV","FastAPI","133 tests"],
+    aim:"Signature checks and document tamper checks usually live in separate tools, and neither will tell you when it does not have enough to go on.",
+    method:"An offline branch compares signatures with a Siamese network trained with contrastive loss on CEDAR and BHSig260. An online branch reads dynamic pen data with a BiLSTM on SVC2004. Page, metadata and file registry checks run alongside, and every factor feeds an abstention aware fusion step.",
+    out:"Offline signature verification reached 0.965 AUC on unseen writers, and adding online signatures cut the equal error rate to 7.4%. Delivered as a FastAPI web app with role based access, PDF case reports, a hash chained audit trail and 133 automated tests. Co-authored paper under review at INDIACom 2027.",
+    links:[{ href:"https://drive.google.com/file/d/1p23z8sQM_B9394ahzlydpycg3eHz4MEi/view", label:"Read the paper" }]
+  },
+  {
+    n:"03", tag:"Clinical systems", title:"Emergency Department Triage and Medico Legal Workflow",
+    meta:"2026",
+    blurb:"An emergency department console for five level AIIMS TP triage, quick registration, and India's medico legal case (MLC) workflow from arrival to disposition. It grew out of my four week Emergency and Casualty placement at PES Hospital.",
     role:null,
-    tags:["CNN","Transformer","Cross attention","Edge deployment"],
-    aim:"Sarcopenia screening needs to happen where older adults actually are, not in a gait lab, and it has to hold up on a person the model has never seen.",
-    method:"Two branches, one over the raw signal and one over handcrafted biomedical features, joined by a learned cross attention fusion layer that is bidirectional rather than a late concatenation.",
-    out:"92.2% classification accuracy and an R squared of 0.97 on a subject independent split, in a model small enough to run on wearable hardware.",
-    link:null
+    tags:["Flask","RBAC","SHA 256 audit log","106 tests"],
+    aim:"Emergency departments run on speed, but medico legal cases run on proof. The same screen has to serve both without slowing a clinician down.",
+    method:"Triage advice is recomputed on the server at submission, so the advisory only safeguard cannot be bypassed by editing client code. A mandatory reporting engine (POCSO, IDSP) keeps a chain of custody evidence log.",
+    out:"Role based access control, a tamper evident audit log, and 106 automated tests across four suites.",
+    links:[{ href:"https://ed-triage-snowy.vercel.app", label:"Open the live demo" }]
   },
   {
     n:"04", tag:"Generative AI", title:"Emotion aware multi voice audiobook generation",
-    meta:"2025",
-    blurb:"An end to end pipeline that turns a block of text into an expressive multi speaker audiobook. It works out who is speaking, reads the emotion behind each line, casts a voice per character, and scores the scene underneath.",
-    role:null,
-    tags:["LLM parsing","edge TTS","AudioLDM","Diffusion audio"],
+    meta:"2026",
+    blurb:"An 11 stage pipeline that turns novel text into a fully mixed, multi voice audiobook. It works out who is speaking, reads the emotion behind each line, casts a voice per character, and scores the scene underneath.",
+    role:"Team project with fellow students and Dr. M. Farida Begam, Professor, Dept. of CSE, PES University. Co-author of the published paper.",
+    tags:["Gemini","Edge-TTS","Parler-TTS","AudioLDM","Whisper"],
     aim:"Single voice synthetic narration flattens a book. Dialogue, emotion and scene all carry meaning that a flat read throws away.",
-    method:"LLM based dialogue parsing for speaker attribution, an emotion classifier conditioning delivery per line, dynamic voice mapping, and diffusion based sound effect generation through AudioLDM.",
-    out:"A modular pipeline for stitching and narration output where any stage can be swapped without touching the rest.",
-    link:null
+    method:"An LLM (Gemini) tags speakers and emotions, Edge-TTS and Parler-TTS render expressive speech, and AudioLDM generates sound effects, all stitched into a single narrated track.",
+    out:"Intelligibility evaluated with Whisper: emotion conditioned Edge-TTS reached a 5.73% word error rate, three times lower than Parler-TTS. Published at IEEE I4C 2026 and available in IEEE Xplore.",
+    links:[
+      { href:"https://ieeexplore.ieee.org/document/11759954", label:"IEEE Xplore" },
+      { href:"https://drive.google.com/file/d/1Amo0Kq6c13KqUv2QrQ556F0WI5F0-fpz/view", label:"Read the paper" }
+    ]
+  }
+];
+
+var PAPERS = [
+  {
+    t:"Muscle Degeneration Risk Detection Using Surface EMG Signals: A Dual-Branch Cross-Attention Temporal-Channel Transformer Approach",
+    role:"First author", venue:"NCC 2027, IISc Bengaluru", status:"Under review",
+    links:[{ href:"https://drive.google.com/file/d/14aVwEu9nkjODLwd9y9UO3kgC_5glYksm/view", label:"PDF" }]
+  },
+  {
+    t:"Emotion-Aware Multi-Voice Generative Audiobook System Using LLM & Multimodal Generative AI",
+    role:"Co-author", venue:"IEEE I4C 2026, Ramaiah Institute of Technology, Bengaluru", status:"Published in IEEE Xplore",
+    links:[
+      { href:"https://ieeexplore.ieee.org/document/11759954", label:"IEEE Xplore" },
+      { href:"https://drive.google.com/file/d/1Amo0Kq6c13KqUv2QrQ556F0WI5F0-fpz/view", label:"PDF" }
+    ]
+  },
+  {
+    t:"Abstention-Aware Fusion for Signature and Document Authentication",
+    role:"Co-author", venue:"INDIACom 2027, BVICAM, New Delhi", status:"Under review",
+    links:[{ href:"https://drive.google.com/file/d/1p23z8sQM_B9394ahzlydpycg3eHz4MEi/view", label:"PDF" }]
   }
 ];
 
 var TIMELINE = [
-  { w:"School", t:"Mini Nobel Prize and School Blue", d:"Gear Innovative International School. Science and innovation, plus all round performance across academics and extracurriculars." },
+  { w:"2018 to 2023", t:"Gear Innovative International School", d:"Class XII (CBSE) with Physics, Chemistry, Mathematics and Biology. Mini Nobel Prize in Grade 11 and the School Blue Award." },
   { w:"2023", t:"B.Tech CSE begins at PES University", d:"Foundation years in Bangalore. Algorithms, systems, and the first end to end builds." },
-  { w:"Mid degree", t:"MedTech minor and the hospital floor", d:"Radiology and imaging, healthcare informatics and biostatistics, then a hospital internship in Emergency and Casualty at PES Hospital." },
-  { w:"2025", t:"Signals and generative audio", d:"The sEMG sarcopenia model with cross attention fusion, and the emotion aware multi voice audiobook pipeline." },
-  { w:"5th and 6th sem", t:"Prof. C. N. R. Rao Merit Scholarship", d:"Awarded for academic excellence at PES University." },
-  { w:"2026", t:"Clinical software, in earnest", d:"The emergency department triage and medico legal workflow system, built to compliance mandates and verified by 106 automated tests." },
-  { w:"Now", t:"Capstone and teaching", d:"ForenSight AI with a four person team, and teaching assistant for Data Structures and Algorithms under Prof. N. S. Kumar." },
-  { w:"2027", t:"Open to what comes next", d:"Graduating in 2027. Looking for software engineering, machine learning and health tech roles, and pointed at computational biology after that." }
+  { w:"3rd and 4th sem", t:"Distinction, two semesters running", d:"Awarded for academic excellence at PES University." },
+  { w:"2025", t:"Into biomedical signals", d:"Independent research on muscle degeneration risk detection from surface EMG begins, alongside the MedTech minor's medical coursework." },
+  { w:"5th and 6th sem", t:"Prof. C. N. R. Rao Merit Scholarship", d:"Top 25% by SGPA in the department, in two consecutive semesters." },
+  { w:"June 2026", t:"Emergency and Casualty, PES Hospital", d:"Four weeks full time on an active emergency floor, which became the emergency department triage console." },
+  { w:"2026", t:"Papers and the capstone", d:"The audiobook paper published at IEEE I4C 2026. ForenSight AI completed, with its paper and the first author sEMG paper submitted for review." },
+  { w:"Aug to Dec 2026", t:"Teaching", d:"Teaching assistant for Data Structures and Algorithms under Prof. N. S. Kumar, and for the MedInnTech minor's incoming cohorts." },
+  { w:"2027", t:"Graduation, then graduate school", d:"Graduating in May 2027 and applying to graduate programmes in computational biology and bioinformatics." }
 ];
 
 var KIT = [
   { g:"Languages and core", items:[
-    ["Python","ForenSight AI, sEMG model, audiobook pipeline"],["C","Systems coursework"],["Java","Coursework and OOP builds"],
-    ["NumPy","sEMG model, audiobook pipeline"],["Pandas","Healthcare analytics"],["Matplotlib","Every result plot I have ever defended"],
+    ["Python","sEMG model, ForenSight AI, audiobook pipeline, ED triage console"],["C","DSA teaching assistant, systems coursework"],["Java","Coursework"],
+    ["SQL","ED triage console, database coursework"],["JavaScript","ED triage console"],
+    ["NumPy","sEMG model, audiobook pipeline"],["Pandas","Healthcare analytics"],["Scikit-learn","Baselines, healthcare analytics"],
+    ["OpenCV","ForenSight AI"],["Matplotlib","Every result plot I have ever defended"],
     ["Data structures and algorithms","Teaching assistant, PES University"]
   ]},
-  { g:"Machine learning", items:[
-    ["CNNs","sEMG sarcopenia model"],["Transformers","sEMG sarcopenia model"],["Cross attention fusion","sEMG sarcopenia model"],
-    ["Siamese networks","ForenSight AI"],["BiLSTM","ForenSight AI"],["scikit learn","Healthcare analytics, baselines"],
-    ["SHAP and LIME","ForenSight AI"],["Subject independent validation","sEMG sarcopenia model"],["Edge model optimisation","sEMG sarcopenia model"]
+  { g:"Machine learning and AI", items:[
+    ["CNNs","sEMG model"],["Transformers","sEMG model"],["Cross attention fusion","sEMG model (LCAF)"],
+    ["Siamese networks","ForenSight AI"],["BiLSTM","ForenSight AI"],["Biomedical signal classification and regression","sEMG model"],
+    ["Edge model optimisation","sEMG model, 359K parameters"],["Anomaly detection (Isolation Forest)","Anomaly detection work"],
+    ["LLM pipelines","Audiobook pipeline (Gemini)"],["Text to speech","Audiobook pipeline (Edge-TTS, Parler-TTS)"],["Diffusion audio","Audiobook pipeline (AudioLDM)"],
+    ["RAG with local LLMs (Ollama)","ED triage console AI copilot"]
+  ]},
+  { g:"Evaluation and statistics", items:[
+    ["ROC and AUC analysis","ForenSight AI"],["Equal error rate","ForenSight AI"],["Subject grouped validation","sEMG model"],
+    ["Word error rate","Audiobook pipeline (Whisper)"],["Bootstrap confidence intervals","Model evaluation"],["Biostatistics and healthcare analytics","MedTech minor"]
   ]},
   { g:"Clinical software", items:[
-    ["Flask","ED triage console"],["PostgreSQL","ED triage console"],["Role based access control","ED triage console"],
-    ["Audit logging","ED triage console, ForenSight AI"],["Session based auth","ED triage console"],
-    ["POCSO, BNSS, DPDP, NABH","ED triage console"],["Clinical workflow design","ED triage console"]
+    ["FastAPI","ForenSight AI"],["Flask","ED triage console"],["REST APIs","ForenSight AI, ED triage console"],
+    ["PostgreSQL","ED triage console"],["SQLite","ED triage console"],["Role based access control","ED triage console, ForenSight AI"],
+    ["Hash chained audit logging","ED triage console, ForenSight AI"],["Automated testing","ED triage console (106 tests), ForenSight AI (133 tests)"],
+    ["Clinical workflow design","ED triage console"],["POCSO and IDSP reporting","ED triage console"]
   ]},
   { g:"Imaging and informatics", items:[
-    ["DICOM and PACS","MedTech minor"],["X ray, CT, MRI, ultrasound","Radiology and imaging"],["Sobel filtering","Image processing"],
-    ["Otsu thresholding","Image processing, ForenSight AI"],["Morphological operations","Image processing"],
-    ["HL7 and FHIR","Healthcare informatics"],["Biostatistics","Healthcare analytics"]
+    ["DICOM and PACS","MedTech minor"],["X ray, CT, MRI, ultrasound","Radiology and imaging"],["Sobel filtering","Medical image processing"],
+    ["Otsu thresholding","Medical image processing"],["Morphological operations","Medical image processing"],
+    ["Clinical decision algorithms","Algorithms in Medicine"],["HL7 and FHIR","Healthcare informatics"],["ABDM and EHR data standards","Healthcare informatics"]
   ]},
   { g:"Platforms", items:[
-    ["Git and GitHub","Everything"],["Linux","Everything"],["MERN stack","Full stack coursework"],
-    ["Cisco Packet Tracer","Networks"],["Mininet","Networks"]
+    ["Git and GitHub","Everything"],["Linux (Ubuntu)","Everything"],["Jupyter Notebooks","Experiments"],
+    ["Google Colab","Model training"],["Hugging Face","Audiobook pipeline"]
   ]}
 ];
 
 var AWARDS = [
-  { b:"CNR", t:"Prof. C. N. R. Rao Merit Scholarship", s:"PES University, 5th and 6th semester", d:"Awarded for academic excellence." },
-  { b:"MNP", t:"Mini Nobel Prize", s:"Gear Innovative International School", d:"For excellence in science and innovation." },
-  { b:"BLUE", t:"School Blue Award", s:"Gear Innovative International School", d:"For all round performance across academics and extracurriculars." }
+  { b:"CNR", t:"Prof. C. N. R. Rao Merit Scholarship", s:"PES University, 5th and 6th semesters (2025, 2026)", d:"Awarded to students placed in the top 25% by SGPA in the department." },
+  { b:"DIST", t:"Distinction", s:"PES University, 3rd and 4th semesters", d:"Awarded for academic excellence." },
+  { b:"MNP", t:"Mini Nobel Prize", s:"Gear Innovative International School, Grade 11", d:"Awarded for a panel discussion on a personal interest in science." },
+  { b:"BLUE", t:"School Blue Award", s:"Gear Innovative International School, 2023", d:"For all round performance across academics and extracurricular activities." }
 ];
 
 /* ========== RENDER ========== */
-var words = ["Document forensics","Signature verification","Surface EMG","Clinical workflow","Medical imaging","Computational biology"];
+var words = ["Computational biology","Biomedical data science","Surface EMG","Clinical workflow","Medical imaging","Signature verification"];
 var mqHtml = words.map(function(w){ return w + "<em>&#9671;</em>"; }).join("");
 $("#mq").innerHTML = mqHtml + mqHtml;
 
@@ -737,8 +795,15 @@ $("#pillars").innerHTML = PILLARS.map(function(p){
   return '<div class="card"><h3>' + p.t + "</h3><p style='margin-bottom:0'>" + p.d + "</p></div>";
 }).join("");
 
+function linkBtns(links){
+  if(!links || !links.length) return "";
+  return '<div class="btns" style="margin-top:20px">' + links.map(function(l){
+    return '<a class="btn" href="' + l.href + '" target="_blank" rel="noopener">' + l.label + ' <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M7 17L17 7"></path><path d="M9 7h8v8"></path></svg></a>';
+  }).join("") + "</div>";
+}
+
 $("#work-list").innerHTML = WORK.map(function(w){
-  var link = w.link ? '<div style="margin-top:20px"><a class="btn" href="' + w.link + '" target="_blank" rel="noopener">Open the live demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M7 17L17 7"></path><path d="M9 7h8v8"></path></svg></a></div>' : "";
+  var link = linkBtns(w.links);
   var role = w.role ? "<p>" + w.role + "</p>" : "";
   return '<article class="card">' +
     '<span class="idx">' + w.n + " &nbsp;" + w.tag + " &nbsp;&#183;&nbsp; " + w.meta + "</span>" +
@@ -749,6 +814,11 @@ $("#work-list").innerHTML = WORK.map(function(w){
       "<div><dt>Method</dt><dd>" + w.method + "</dd></div>" +
       "<div><dt>Outcome</dt><dd>" + w.out + "</dd></div>" +
     "</dl></details>" + link + "</article>";
+}).join("");
+
+$("#paper-list").innerHTML = PAPERS.map(function(p, i){
+  return '<article class="card"><span class="idx">0' + (i + 1) + " &nbsp;" + p.role + " &nbsp;&#183;&nbsp; " + p.status + "</span>" +
+    "<h3>" + p.t + '</h3><p class="small" style="margin-bottom:0">' + p.venue + "</p>" + linkBtns(p.links) + "</article>";
 }).join("");
 
 $("#timeline").innerHTML = TIMELINE.map(function(n){
@@ -782,7 +852,7 @@ $("#kit").addEventListener("click", function(e){
 });
 
 /* ========== ROUTER ========== */
-var ROUTES = ["home","about","work","path","toolkit","honours","contact"];
+var ROUTES = ["home","about","work","papers","path","toolkit","honours","contact"];
 var navLinks = [].slice.call(document.querySelectorAll("#nav a"));
 var currentRoute = null;
 
